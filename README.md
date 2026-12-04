@@ -1,4 +1,4 @@
-# DecodeLabs-Internship
+
 
 ## Python To-Do List Application
 This repository contains a simple command-line based To-Do List application developed using Python as part of the DecodeLabs Internship Program.
